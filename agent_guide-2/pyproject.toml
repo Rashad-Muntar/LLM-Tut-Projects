@@ -1,0 +1,25 @@
+[project]
+name = "agent-guide-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rashad", email = "muntartoure@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "cairosvg>=2.9.1",
+    "dotenv>=0.9.9",
+    "ipython>=9.19.1",
+    "langchain>=1.7.1",
+    "langchain-google-genai>=4.6.1",
+    "langchain-sandbox>=0.0.3",
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+agent-guide-2 = "agent_guide_2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
